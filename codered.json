@@ -1,9 +1,9 @@
 {
- "as_of": "2026-12-13T22:59:15.676505+00:00",
- "bag": 70816.91,
- "btc": 47815.92,
- "mcap": 1740737216529.8784,
- "mayer": 0.686,
+ "as_of": "2026-12-13T23:14:20.908954+00:00",
+ "bag": 70869.57,
+ "btc": 47770.9,
+ "mcap": 1741635132244.7358,
+ "mayer": 0.685,
  "anchor": 120000,
  "multiple": 0.59,
  "code_red": {
@@ -180,82 +180,107 @@
    "at": "2026-12-07T05:40:20.668820+00:00",
    "status": "CONFIRMED",
    "acked": false
+  },
+  "btc_50w@2026-12-13": {
+   "at": "2026-12-13T23:14:31.385769+00:00",
+   "status": "CONFIRMED",
+   "acked": false
+  },
+  "PUMP_20w@2026-12-13": {
+   "at": "2026-12-13T23:14:33.436306+00:00",
+   "status": "CONFIRMED",
+   "acked": false
+  },
+  "ZRO_20w@2026-12-13": {
+   "at": "2026-12-13T23:14:34.905112+00:00",
+   "status": "CONFIRMED",
+   "acked": false
+  },
+  "INJ_20w@2026-12-13": {
+   "at": "2026-12-13T23:14:36.873348+00:00",
+   "status": "CONFIRMED",
+   "acked": false
+  },
+  "ira_wrong_exit@2026-12-13": {
+   "at": "2026-12-13T23:14:39.161404+00:00",
+   "status": "CONFIRMED",
+   "acked": false
   }
  },
  "lines": {
   "BTC": {
-   "week": "2026-12-06",
-   "close": 46390.51,
-   "sma50": 72996.20839999999,
-   "sma20": 72635.94400000002,
-   "sma200d": 69701.34295,
-   "last": 47704.87
+   "week": "2026-12-13",
+   "close": 47770.9,
+   "sma50": 72194.08059999999,
+   "sma20": 71757.4355,
+   "sma200d": 69701.6731,
+   "last": 47770.9
   },
   "PUMP": {
-   "week": "2026-12-06",
-   "close": 0.002368,
-   "sma20": 0.0037437500000000005,
-   "sma10": 0.0038847,
-   "sma8": 0.003339375,
-   "sma5": 0.0028258000000000003,
+   "week": "2026-12-13",
+   "close": 0.002414,
+   "sma20": 0.0037637500000000006,
+   "sma10": 0.0034745000000000006,
+   "sma8": 0.003119875,
+   "sma5": 0.002604,
    "trail": {
     "armed": false,
     "peak": 0.006516,
     "stop": 0.004843500000000001,
     "armed_week": "2026-09-20",
     "fired_week": "2026-10-18",
-    "line": 0.0037437500000000005,
+    "line": 0.0037637500000000006,
     "weeks": 20
    }
   },
   "PEPE": {
-   "week": "2026-12-06",
-   "close": 3.51e-06,
-   "sma20": 3.759e-06,
-   "sma10": 4.098e-06,
-   "sma8": 4.0462500000000004e-06,
-   "sma5": 3.84e-06,
+   "week": "2026-12-13",
+   "close": 3.63e-06,
+   "sma20": 3.7920000000000003e-06,
+   "sma10": 4.020999999999999e-06,
+   "sma8": 3.99875e-06,
+   "sma5": 3.576e-06,
    "trail": {
     "armed": false,
     "peak": null,
     "stop": null,
     "armed_week": null,
     "fired_week": null,
-    "line": 4.0462500000000004e-06,
+    "line": 3.99875e-06,
     "weeks": 8
    }
   },
   "ZRO": {
-   "week": "2026-12-06",
-   "close": 0.6949,
-   "sma20": 1.2916399999999997,
-   "sma10": 1.55039,
-   "sma8": 1.4273375,
-   "sma5": 1.19652,
+   "week": "2026-12-13",
+   "close": 0.6362,
+   "sma20": 1.2803999999999998,
+   "sma10": 1.41676,
+   "sma8": 1.2735625000000002,
+   "sma5": 1.0139799999999999,
    "trail": {
     "armed": false,
     "peak": 2.1127,
     "stop": 1.6752024999999997,
     "armed_week": "2026-09-27",
     "fired_week": "2026-11-08",
-    "line": 1.2916399999999997,
+    "line": 1.2803999999999998,
     "weeks": 20
    }
   },
   "INJ": {
-   "week": "2026-12-06",
-   "close": 5.316,
-   "sma20": 6.3725000000000005,
-   "sma10": 7.185,
-   "sma8": 7.055875,
-   "sma5": 6.529000000000001,
+   "week": "2026-12-13",
+   "close": 4.854,
+   "sma20": 6.3651,
+   "sma10": 6.9069,
+   "sma8": 6.572875,
+   "sma5": 5.894,
    "trail": {
     "armed": false,
     "peak": 8.718,
     "stop": 7.332450000000001,
     "armed_week": "2026-09-20",
     "fired_week": "2026-11-01",
-    "line": 6.3725000000000005,
+    "line": 6.3651,
     "weeks": 20
    }
   }
@@ -263,8 +288,8 @@
  "positions": {
   "PUMP": {
    "units": 10823173.571707,
-   "price": 0.002406,
-   "usd": 26040.56
+   "price": 0.002414,
+   "usd": 26127.14
   },
   "PEPE": {
    "units": 9177828580.40845,
@@ -273,23 +298,23 @@
   },
   "ZRO": {
    "units": 17228.11790152,
-   "price": 0.6382,
-   "usd": 10994.98
+   "price": 0.6362,
+   "usd": 10960.53
   },
   "INJ": {
    "units": 89.71425839,
-   "price": 4.848,
-   "usd": 434.93
+   "price": 4.854,
+   "usd": 435.47
   },
   "SOL": {
    "units": 0.264913631,
-   "price": 57.67,
-   "usd": 15.28
+   "price": 57.59,
+   "usd": 15.26
   },
   "ETH": {
    "units": 0.01061345882508,
-   "price": 1473.6,
-   "usd": 15.64
+   "price": 1474.78,
+   "usd": 15.65
   }
  },
  "bags": {
@@ -654,6 +679,56 @@
    "acked": false,
    "status": "CONFIRMED",
    "alerts_sent": 7
+  },
+  {
+   "bag": "main",
+   "key": "btc_50w@2026-12-13",
+   "level": "red",
+   "title": "Bitcoin Sunday close under 50-week minus 3%: sell the attention side",
+   "at": "2026-12-13T23:14:31.385769+00:00",
+   "acked": false,
+   "status": "CONFIRMED",
+   "alerts_sent": 1
+  },
+  {
+   "bag": "main",
+   "key": "PUMP_20w@2026-12-13",
+   "level": "red",
+   "title": "PUMP Sunday close under its 20-week line minus the band: sell PUMP",
+   "at": "2026-12-13T23:14:33.436306+00:00",
+   "acked": false,
+   "status": "CONFIRMED",
+   "alerts_sent": 1
+  },
+  {
+   "bag": "main",
+   "key": "ZRO_20w@2026-12-13",
+   "level": "red",
+   "title": "ZRO Sunday close under its 20-week line minus the band: sell ZRO",
+   "at": "2026-12-13T23:14:34.905112+00:00",
+   "acked": false,
+   "status": "CONFIRMED",
+   "alerts_sent": 1
+  },
+  {
+   "bag": "main",
+   "key": "INJ_20w@2026-12-13",
+   "level": "red",
+   "title": "INJ Sunday close under its 20-week line minus the band: sell INJ",
+   "at": "2026-12-13T23:14:36.873348+00:00",
+   "acked": false,
+   "status": "CONFIRMED",
+   "alerts_sent": 1
+  },
+  {
+   "bag": "ira",
+   "key": "ira_wrong_exit@2026-12-13",
+   "level": "red",
+   "title": "IRA: Bitcoin week under its 50-week minus 3%: sell the IRA bag (I-was-wrong exit)",
+   "at": "2026-12-13T23:14:39.161404+00:00",
+   "acked": false,
+   "status": "CONFIRMED",
+   "alerts_sent": 1
   }
  ],
  "stock_hist": {
